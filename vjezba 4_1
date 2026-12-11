@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LEGO Harry Potter</title>
+
+    <!-- Favicon stranice -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+    <!-- ZAGLAVLJE -->
+    <header>
+        <h1>LEGO Harry Potter</h1>
+        <p>Discover the magical world of LEGO Harry Potter!</p>
+    </header>
+
+    <!-- BANNER -->
+    <section>
+        <h2>Welcome to the Wizarding World!</h2>
+
+        <img src="https://placehold.co/1000x400?text=LEGO+Harry+Potter"
+             alt="LEGO Harry Potter kolekcija"
+             width="1000">
+
+        <p>
+            Explore the magical world of Harry Potter through LEGO games
+            and discover your favorite characters and adventures.
+        </p>
+    </section>
+
+    <!-- NAVIGACIJA -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="#igre">Igre</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <!-- GLAVNI SADRŽAJ -->
+    <main>
+
+        <section id="igre">
+            <h2>LEGO Harry Potter Games</h2>
+
+            <!-- PRVA IGRA -->
+            <article>
+                <h3>LEGO Harry Potter: Years 1-4</h3>
+
+                <img src="https://placehold.co/400x250?text=Years+1-4"
+                     alt="LEGO Harry Potter Years 1-4"
+                     width="400">
+
+                <p>
+                    Experience the first four years of Harry Potter's
+                    magical journey at Hogwarts. Explore the castle,
+                    learn spells and solve puzzles with your favorite
+                    characters.
+                </p>
+            </article>
+
+            <!-- DRUGA IGRA -->
+            <article>
+                <h3>LEGO Harry Potter: Years 5-7</h3>
+
+                <img src="https://placehold.co/400x250?text=Years+5-7"
+                     alt="LEGO Harry Potter Years 5-7"
+                     width="400">
+
+                <p>
+                    Continue the adventure through the final years
+                    of Harry Potter's story. Face new challenges,
+                    discover dark secrets and fight against
+                    Lord Voldemort.
+                </p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- PODNOŽJE -->
+    <footer id="kontakt">
+        <h2>Kontakt</h2>
+
+        <p>Autor: Ines Obradović</p>
+        <p>E-mail: ines@example.com</p>
+        <p>&copy; 2026 LEGO Harry Potter Collection</p>
+    </footer>
+
+</body>
+</html>
