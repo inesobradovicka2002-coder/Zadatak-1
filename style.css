@@ -289,3 +289,61 @@ footer a {
         font-size: 26px;
     }
 }
+
+/* ELEGANTNIJA TIPOGRAFIJA */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+}
+
+.brand-name {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    font-size: 19px;
+}
+
+.about-section h2,
+.services-section h2 {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.service-card h3 {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.gallery-preview h2,
+.appointment-section h2 {
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.about-content p {
+    font-size: 21px;
+}
+
+@media (max-width: 650px) {
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .about-section h2,
+    .services-section h2,
+    .gallery-preview h2,
+    .appointment-section h2 {
+        font-size: 30px;
+    }
+}
