@@ -1,129 +1,114 @@
 
 <!DOCTYPE html>
 <html lang="hr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Beauty Studio</title>
+    <title>Beauty Studio | Ljepota u detaljima</title>
 
-    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="skin-care.ico">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h1>Beauty Studio</h1>
-        <p>Salon posvećen ljepoti i njezi.</p>
-    </header>
+<header class="top-header">
+    <p class="brand-name">BEAUTY STUDIO</p>
+    <p class="brand-subtitle">LJEPOTA U DETALJIMA</p>
+</header>
 
-    <!-- BANNER -->
-    <section>
-        <h2>Dobrodošli u naš salon</h2>
+<nav>
+    <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="#o-nama">O nama</a></li>
+        <li><a href="#usluge">Usluge</a></li>
+        <li><a href="galerija.html">Galerija</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
 
-        <img src="images/nokti.jpeg"
-             alt="Smeđi i nude nokti"
-             width="800">
+<section class="hero">
+    <img src="images/nokti.jpeg" alt="Elegantna manikura u Beauty Studiju">
 
-        <p>
-            Prepustite se profesionalnoj njezi i uživajte
-            u trenucima posvećenima sebi.
-        </p>
+    <div class="hero-text">
+        <p class="hero-small">DOBRODOŠLI U BEAUTY STUDIO</p>
+        <h1>Ljepota je u detaljima.</h1>
+        <p>Trenuci njege, elegancije i posvećenosti sebi.</p>
+        <a href="kontakt.html" class="hero-button">REZERVIRAJ TERMIN</a>
+    </div>
+</section>
+
+<main>
+
+    <section id="o-nama" class="about-section">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800"
+                 alt="Profesionalno uređeni nokti">
+        </div>
+
+        <div class="about-text">
+            <p class="section-label">NAŠA PRIČA</p>
+            <h2>Mjesto posvećeno tvojoj ljepoti.</h2>
+
+            <p>
+                Dobrodošli u Beauty Studio, mjesto u kojem se ljepota
+                susreće s pažnjom prema detaljima.
+            </p>
+
+            <p>
+                Vjerujemo da svaki trenutak njege treba biti posebno
+                iskustvo. Naš cilj je pružiti kvalitetnu uslugu i
+                učiniti da se osjećate lijepo i zadovoljno.
+            </p>
+
+            <a href="kontakt.html" class="text-link">KONTAKTIRAJ NAS →</a>
+        </div>
     </section>
 
-    <!-- NAVIGACIJA -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Početna</a></li>
-            <li><a href="#usluge">Usluge</a></li>
-            <li><a href="#galerija">Galerija</a></li>
-            <li><a href="#kontakt">Kontakt</a></li>
-        </ul>
-    </nav>
+    <section id="usluge" class="services-section">
+        <p class="section-label">ŠTO NUDIMO</p>
+        <h2>Naše usluge</h2>
 
-    <!-- GLAVNI SADRŽAJ -->
-    <main>
-
-        <!-- O NAMA -->
-        <section>
-            <h2>O našem salonu</h2>
-
-            <p>
-                Dobrodošli u Beauty Studio, salon posvećen ljepoti i njezi.
-            </p>
-
-            <p>
-                Nudimo manikuru, gel nokte i trajni lak.
-                Naš cilj je da svaka klijentica bude zadovoljna.
-            </p>
-        </section>
-
-        <!-- USLUGE -->
-        <section id="usluge">
-
-            <h2>Naše usluge</h2>
+        <div class="service-grid">
 
             <article>
+                <img src="images/nokti.jpeg" alt="Manikura i gel nokti">
                 <h3>Manikura i gel nokti</h3>
-
-                <img src="images/nokti.jpeg"
-                     alt="Smeđi i nude nokti"
-                     width="300">
-
-                <p>
-                    Profesionalna manikura, geliranje noktiju
-                    i uređivanje prirodnih noktiju.
-                </p>
+                <p>Njega prirodnih noktiju i elegantan izgled uz profesionalnu manikuru.</p>
             </article>
 
             <article>
-                <h3>Trajni lak</h3>
-
                 <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500"
-                     alt="Uređeni nokti s trajnim lakom"
-                     width="300">
-
-                <p>
-                    Trajni lak pruža noktima lijep izgled,
-                    sjaj i dugotrajnu postojanost.
-                </p>
+                     alt="Trajni lak">
+                <h3>Trajni lak</h3>
+                <p>Uredni, sjajni i njegovani nokti za svaki dan.</p>
             </article>
 
-        </section>
+        </div>
+    </section>
 
-        <!-- GALERIJA -->
-        <section id="galerija">
+    <section class="gallery-preview">
+        <p class="section-label">NAŠI RADOVI</p>
+        <h2>Mali detalji, velika razlika.</h2>
+        <p>Pogledajte neke od naših radova u galeriji.</p>
+        <a href="galerija.html" class="text-link">POGLEDAJ GALERIJU →</a>
+    </section>
 
-            <h2>Galerija</h2>
+    <section class="appointment-section">
+        <h2>Vrijeme je za malo pažnje sebi.</h2>
+        <p>Odaberite svoj termin i prepustite se trenucima njege.</p>
+        <a href="kontakt.html" class="hero-button">KONTAKTIRAJ NAS</a>
+    </section>
 
-            <img src="images/nokti.jpeg"
-                 alt="Primjer manikure"
-                 width="300">
+</main>
 
-            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500"
-                 alt="Primjer uređenih noktiju"
-                 width="300">
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer id="kontakt">
-
-        <h2>Kontakt</h2>
-
-        <p>Beauty Studio</p>
-        <p>Autor: Ines Obradović</p>
-        <p>E-mail: info@beautystudio.hr</p>
-
-        <p>&copy; 2026 Beauty Studio</p>
-
-    </footer>
+<footer id="kontakt">
+    <h2>BEAUTY STUDIO</h2>
+    <p>Ljepota je u detaljima.</p>
+    <p>Autor: Ines Obradović</p>
+    <p>&copy; 2026 Beauty Studio</p>
+</footer>
 
 </body>
 </html>
