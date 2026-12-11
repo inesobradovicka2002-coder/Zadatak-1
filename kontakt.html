@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Beauty Studio</title>
+    <link rel="icon" type="image/x-icon" href="skin-care.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>BEAUTY STUDIO</h1>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="index.html#usluge">Usluge</a>
+            <a href="galerija.html">Galerija</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Kontaktirajte nas</h2>
+            <p>Želite rezervirati svoj termin? Ispunite obrazac.</p>
+
+            <form action="hvala.html" method="get">
+
+                <label for="ime">Ime i prezime:</label>
+                <input type="text" id="ime" name="ime"
+                       placeholder="Unesite ime i prezime" required>
+
+                <label for="email">E-mail adresa:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="ime@email.com" required>
+
+                <label for="telefon">Broj telefona:</label>
+                <input type="tel" id="telefon" name="telefon"
+                       placeholder="Unesite broj telefona" required>
+
+                <label for="usluga">Odaberite uslugu:</label>
+                <select id="usluga" name="usluga" required>
+                    <option value="">Odaberite uslugu</option>
+                    <option value="Manikura">Manikura</option>
+                    <option value="Trajni lak">Trajni lak</option>
+                    <option value="Gel nokti">Gel nokti</option>
+                </select>
+
+                <label for="datum">Željeni datum:</label>
+                <input type="date" id="datum" name="datum" required>
+
+                <label for="poruka">Poruka:</label>
+                <textarea id="poruka" name="poruka"
+                          placeholder="Napišite dodatne informacije..."
+                          rows="5"></textarea>
+
+                <button type="submit">Pošalji upit</button>
+
+            </form>
+
+            <p>
+                Napomena: Ovo je demonstracijski obrazac.
+                Podaci se ne šalju stvarnom salonu.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>BEAUTY STUDIO</p>
+        <p>Ljepota je u detaljima.</p>
+        <p>© 2026 Beauty Studio</p>
+    </footer>
+
+</body>
+</html>
