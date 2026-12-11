@@ -1,31 +1,128 @@
+
 <!DOCTYPE html>
 <html lang="hr">
+
 <head>
     <meta charset="UTF-8">
-    <title>Beauty Studio</title>
-    <link rel="icon" type="image/x-icon" href="skin-care.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Beauty Studio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="skin-care.ico">
 </head>
+
 <body>
 
-    <h1>Beauty Studio</h1>
+    <!-- HEADER -->
+    <header>
+        <h1>Beauty Studio</h1>
+        <p>Salon posvećen ljepoti i njezi.</p>
+    </header>
 
-    <h2>O našem salonu</h2>
+    <!-- BANNER -->
+    <section>
+        <h2>Dobrodošli u naš salon</h2>
 
-    <p>Dobrodošli u Beauty Studio, salon posvećen ljepoti i njezi.</p>
+        <img src="images/nokti.jpeg"
+             alt="Smeđi i nude nokti"
+             width="800">
 
-    <p>Nudimo manikuru, gel nokte i trajni lak. Naš cilj je da svaka klijentica bude zadovoljna.</p>
+        <p>
+            Prepustite se profesionalnoj njezi i uživajte
+            u trenucima posvećenima sebi.
+        </p>
+    </section>
 
-    <h2>Naše usluge</h2>
+    <!-- NAVIGACIJA -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="#usluge">Usluge</a></li>
+            <li><a href="#galerija">Galerija</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
 
-    <p>Manikura, geliranje noktiju i uređivanje prirodnih noktiju.</p>
+    <!-- GLAVNI SADRŽAJ -->
+    <main>
 
-    <h2>Galerija</h2>
+        <!-- O NAMA -->
+        <section>
+            <h2>O našem salonu</h2>
 
-    <img src="images/nokti.jpeg" alt="Smeđi i nude nokti" width="300">
+            <p>
+                Dobrodošli u Beauty Studio, salon posvećen ljepoti i njezi.
+            </p>
 
+            <p>
+                Nudimo manikuru, gel nokte i trajni lak.
+                Naš cilj je da svaka klijentica bude zadovoljna.
+            </p>
+        </section>
 
-    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500" alt="Uređeni nokti" width="300">
+        <!-- USLUGE -->
+        <section id="usluge">
+
+            <h2>Naše usluge</h2>
+
+            <article>
+                <h3>Manikura i gel nokti</h3>
+
+                <img src="images/nokti.jpeg"
+                     alt="Smeđi i nude nokti"
+                     width="300">
+
+                <p>
+                    Profesionalna manikura, geliranje noktiju
+                    i uređivanje prirodnih noktiju.
+                </p>
+            </article>
+
+            <article>
+                <h3>Trajni lak</h3>
+
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500"
+                     alt="Uređeni nokti s trajnim lakom"
+                     width="300">
+
+                <p>
+                    Trajni lak pruža noktima lijep izgled,
+                    sjaj i dugotrajnu postojanost.
+                </p>
+            </article>
+
+        </section>
+
+        <!-- GALERIJA -->
+        <section id="galerija">
+
+            <h2>Galerija</h2>
+
+            <img src="images/nokti.jpeg"
+                 alt="Primjer manikure"
+                 width="300">
+
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500"
+                 alt="Primjer uređenih noktiju"
+                 width="300">
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="kontakt">
+
+        <h2>Kontakt</h2>
+
+        <p>Beauty Studio</p>
+        <p>Autor: Ines Obradović</p>
+        <p>E-mail: info@beautystudio.hr</p>
+
+        <p>&copy; 2026 Beauty Studio</p>
+
+    </footer>
 
 </body>
 </html>
